@@ -1,0 +1,6 @@
+{
+  "name": "TripMind",
+  "description": "TripMind — Personal Intelligent Travel Agent powered by a utility-based decision engine, budget optimizer, and Haversine route planner.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
